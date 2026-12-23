@@ -1,6 +1,7 @@
 # 茶知源 · 欢迎搜索引擎与 AI 检索/引用爬虫抓取
 User-agent: *
 Allow: /
+Disallow: /admin
 
 # 主流生成式 AI 与搜索爬虫（显式放行）
 User-agent: GPTBot
