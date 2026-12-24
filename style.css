@@ -40,6 +40,8 @@ section p{margin:9px 0}
 .provenance h2{border:0;margin-top:8px;font-size:16px}
 .site-footer{background:var(--paper);border-top:1px solid var(--line);padding:22px 0;font-size:13px;color:var(--muted)}
 .site-footer p{margin:4px 0}
+.admin-entry{margin-top:12px!important;padding-top:10px;border-top:1px dashed var(--line);font-size:12px}
+.admin-entry a{color:var(--muted)}
 .article-body h2{font-size:19px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .article-body h3{font-size:16px;margin:24px 0 8px}
 .article-body ul,.article-body ol{padding-left:24px;margin:10px 0}
