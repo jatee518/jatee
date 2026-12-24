@@ -247,7 +247,7 @@ tbody tr:last-child td{border-bottom:0}
   padding:15px 16px 11px;margin:0}
 .table-wrap table{border:0;border-radius:0}
 th,td{padding:12px 14px}
-thead th{background:#eef4ee;border-bottom:1px solid #d6e2d7;font-weight:700}
+thead th{background:#eef4ee;border-bottom:1px solid #d6e2d7;font-weight:700;white-space:nowrap}
 table.cols-2 th:first-child,table.cols-2 td:first-child{width:150px;min-width:120px;white-space:nowrap;
   font-weight:600;color:var(--ink)}
 table.cols-3{min-width:580px}
