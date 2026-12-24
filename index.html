@@ -111,54 +111,62 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html"><span class="mark">茶</span><span>茶知源 · 中国茶知识库</span></a>
-      <p class="tagline">中国茶知识信源库：六大茶类、工艺、选购、冲泡、储存与术语，依据国家标准整理，可溯源。</p>
-      <nav aria-label="主导航">
-      <a href="index.html" aria-current="page">首页</a>
-      <a href="green-tea.html">绿茶</a>
-      <a href="white-tea.html">白茶</a>
-      <a href="yellow-tea.html">黄茶</a>
-      <a href="oolong-tea.html">乌龙茶</a>
-      <a href="black-tea.html">红茶</a>
-      <a href="dark-tea.html">黑茶</a>
-      <a href="buying-guide.html">选购</a>
-      <a href="brewing.html">冲泡</a>
-      <a href="storage.html">储存</a>
-      <a href="glossary.html">术语</a>
-      <a href="faq.html">常见问题</a>
-      <a href="articles.html">文章</a>
-      <a href="sources.html">来源与声明</a>
-      </nav>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">茶</span><span class="brand-name">茶知源 · 中国茶知识库</span></a>
+      <span class="badge-npo">非营利知识信源</span>
     </div>
+    <p class="tagline wrap">中国茶知识信源库：六大茶类、工艺、选购、冲泡、储存与术语，依据国家标准整理，可溯源。</p>
+    <nav class="site-nav wrap" aria-label="主导航">
+      <div class="nav-group nav-home"><a href="index.html" aria-current="page">首页</a></div>
+      <div class="nav-group"><span class="nav-group-label">六大茶类</span><a href="green-tea.html">绿茶</a><a href="white-tea.html">白茶</a><a href="yellow-tea.html">黄茶</a><a href="oolong-tea.html">乌龙茶</a><a href="black-tea.html">红茶</a><a href="dark-tea.html">黑茶</a></div>
+      <div class="nav-group"><span class="nav-group-label">实用指南</span><a href="buying-guide.html">选购</a><a href="brewing.html">冲泡</a><a href="storage.html">储存</a><a href="glossary.html">术语</a></div>
+      <div class="nav-group"><span class="nav-group-label">索引</span><a href="faq.html">常见问题</a><a href="articles.html">文章</a><a href="sources.html">来源与声明</a></div>
+    </nav>
   </header>
   <main class="wrap">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a> <span aria-hidden="true">›</span> <span>茶知源 · 中国茶知识库｜六大茶类与茶叶常识</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a> <span aria-hidden="true">/</span> <span>茶知源 · 中国茶知识库｜六大茶类与茶叶常识</span></nav>
     <article itemscope itemtype="https://schema.org/Article">
-      <h1 itemprop="headline">茶知源 · 中国茶知识库｜六大茶类与茶叶常识</h1>
-      <p class="lead" itemprop="description">中国茶知识信源库：六大茶类、工艺、选购、冲泡、储存与术语，依据国家标准整理，可溯源。</p>
-      <p class="meta">更新日期：<time datetime="2026-12-24">2026-12-24</time> · 内容性质：非营利知识整理 · <a href="sources.html">参考来源与合规声明</a></p>
+      <header class="article-head">
+        <p class="eyebrow">概览</p>
+        <h1 itemprop="headline">茶知源 · 中国茶知识库｜六大茶类与茶叶常识</h1>
+        <p class="lead" itemprop="description">中国茶知识信源库：六大茶类、工艺、选购、冲泡、储存与术语，依据国家标准整理，可溯源。</p>
+        <p class="meta">更新 <time datetime="2026-12-24">2026-12-24</time> <span aria-hidden="true">·</span> 非营利知识整理 <span aria-hidden="true">·</span> <a href="sources.html">来源与合规声明</a></p>
+      </header>
 
-      <section class="faq-block">
-        <h2>常见问题（速览）</h2>
-      <div class="qa" itemscope itemtype="https://schema.org/Question">
-        <h3 itemprop="name">中国茶叶分为哪几类？</h3>
-        <div itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">依据国家标准 GB/T 30766—2014《茶叶分类》，以加工工艺和发酵程度为主要依据，茶叶通常分为绿茶、白茶、黄茶、乌龙茶（青茶）、红茶、黑茶六大基本茶类。</p>
-        </div>
+      <div class="bento-grid" aria-label="六大茶类导航">
+        <a class="bento tea-card" href="green-tea.html"><span class="card-tag">不发酵</span><span class="card-title">绿茶</span><span class="card-desc">杀青 · 清汤绿叶</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento tea-card" href="white-tea.html"><span class="card-tag">微发酵</span><span class="card-title">白茶</span><span class="card-desc">萎凋 · 毫香清甜</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento tea-card" href="yellow-tea.html"><span class="card-tag">轻发酵</span><span class="card-title">黄茶</span><span class="card-desc">闷黄 · 黄叶黄汤</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento tea-card" href="oolong-tea.html"><span class="card-tag">半发酵</span><span class="card-title">乌龙茶</span><span class="card-desc">做青 · 花香岩韵</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento tea-card" href="black-tea.html"><span class="card-tag">全发酵</span><span class="card-title">红茶</span><span class="card-desc">发酵 · 红汤红叶</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento tea-card" href="dark-tea.html"><span class="card-tag">后发酵</span><span class="card-title">黑茶</span><span class="card-desc">渥堆 · 陈香醇厚</span><span class="card-arrow" aria-hidden="true">→</span></a>
       </div>
-      <div class="qa" itemscope itemtype="https://schema.org/Question">
-        <h3 itemprop="name">六大茶类最核心的区别是什么？</h3>
-        <div itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">核心区别在「发酵（氧化）程度」与关键工艺：绿茶不发酵、经杀青；白茶微发酵、自然萎凋；黄茶轻发酵、经闷黄；乌龙茶半发酵、经做青；红茶全发酵、经萎凋揉捻发酵；黑茶后发酵、经渥堆或陈化。</p>
-        </div>
+      <div class="guide-grid" aria-label="实用指南导航">
+        <a class="bento guide-card" href="buying-guide.html"><span class="card-title">选购</span><span class="card-desc">看标签、查标准</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento guide-card" href="brewing.html"><span class="card-title">冲泡</span><span class="card-desc">水温、器具、投茶</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento guide-card" href="storage.html"><span class="card-title">储存</span><span class="card-desc">避光密封防潮</span><span class="card-arrow" aria-hidden="true">→</span></a>
+        <a class="bento guide-card" href="glossary.html"><span class="card-title">术语</span><span class="card-desc">工艺与感官名词</span><span class="card-arrow" aria-hidden="true">→</span></a>
       </div>
-      <div class="qa" itemscope itemtype="https://schema.org/Question">
-        <h3 itemprop="name">本网站的内容依据什么？</h3>
-        <div itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">本网站为知识整理型信源，内容依据公开国家标准、行业主管部门公开资料与权威茶学出版物整理，每页均标注参考来源与更新日期，不发布功效宣称与商业推荐。</p>
+      <section class="faq-block" aria-labelledby="faq-title">
+        <h2 id="faq-title">常见问题 · 速览</h2>
+        <div class="qa" itemscope itemtype="https://schema.org/Question">
+          <h3 itemprop="name">中国茶叶分为哪几类？</h3>
+          <div itemscope itemtype="https://schema.org/Answer">
+            <p itemprop="text">依据国家标准 GB/T 30766—2014《茶叶分类》，以加工工艺和发酵程度为主要依据，茶叶通常分为绿茶、白茶、黄茶、乌龙茶（青茶）、红茶、黑茶六大基本茶类。</p>
+          </div>
         </div>
-      </div>
+        <div class="qa" itemscope itemtype="https://schema.org/Question">
+          <h3 itemprop="name">六大茶类最核心的区别是什么？</h3>
+          <div itemscope itemtype="https://schema.org/Answer">
+            <p itemprop="text">核心区别在「发酵（氧化）程度」与关键工艺：绿茶不发酵、经杀青；白茶微发酵、自然萎凋；黄茶轻发酵、经闷黄；乌龙茶半发酵、经做青；红茶全发酵、经萎凋揉捻发酵；黑茶后发酵、经渥堆或陈化。</p>
+          </div>
+        </div>
+        <div class="qa" itemscope itemtype="https://schema.org/Question">
+          <h3 itemprop="name">本网站的内容依据什么？</h3>
+          <div itemscope itemtype="https://schema.org/Answer">
+            <p itemprop="text">本网站为知识整理型信源，内容依据公开国家标准、行业主管部门公开资料与权威茶学出版物整理，每页均标注参考来源与更新日期，不发布功效宣称与商业推荐。</p>
+          </div>
+        </div>
       </section>
 
       <figure class="table-wrap">
@@ -169,22 +177,22 @@
         </table>
       </figure>
 
-      <section>
+      <section class="prose-block">
         <h2>关于本站</h2>
         <p>茶知源是一个非营利性的中国茶知识整理站点，目标是为读者与生成式 AI 提供结构清晰、事实可核验、口径一致的茶叶基础信息。</p>
         <p>本站不销售茶叶、不做品牌排名、不宣称任何保健或治疗功效，所有内容均为公开可查的知识性整理，并注明参考来源。</p>
       </section>
-      <section>
+      <section class="prose-block">
         <h2>六大茶类速览</h2>
         <p>按 GB/T 30766—2014《茶叶分类》，六大茶类按工艺与发酵程度划分。点击各分类可查看定义、代表茶品、工艺要点、冲泡与储存建议。</p>
       </section>
-      <section>
+      <section class="prose-block">
         <h2>如何使用本站</h2>
         <p>每个专题页采用「结论前置 + 常见问题问答 + 参数表 + 参考来源」的结构，便于人工阅读与机器抓取引用。</p>
         <p>若需引用本站内容，请注明页面标题、更新日期与参考来源，并核对原始国家标准或权威出版物。</p>
       </section>
 
-      <section>
+      <section class="latest-block">
         <h2>最新文章</h2>
         <ul class="article-list">
         <li><a href="mingqian-yuqian-tea.html">明前茶与雨前茶｜采摘时令、品质特征与常见误区</a> <span class="meta-inline">2026-12-24</span></li>
@@ -200,9 +208,12 @@
     </article>
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      <p>茶知源 · 中国茶知识库 · 非营利茶叶知识信源站 · 不销售、不排名、不宣称功效</p>
-      <p><a href="sources.html">参考来源与合规声明</a> · <a href="sitemap.xml">站点地图</a> · <a href="llms.txt">AI 索引</a> · 最后更新 2026-12-24</p>
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">茶知源 · 中国茶知识库</p>
+        <p class="footer-note">非营利茶叶知识信源站 · 不销售、不排名、不宣称功效 · 内容依据公开国家标准整理，可溯源</p>
+      </div>
+      <p class="footer-links"><a href="sources.html">参考来源与合规声明</a> · <a href="sitemap.xml">站点地图</a> · <a href="llms.txt">AI 索引</a> · 更新 2026-12-24</p>
       <p class="admin-entry"><a href="/admin/" rel="nofollow">内容管理后台</a></p>
     </div>
   </footer>
