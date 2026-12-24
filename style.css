@@ -190,3 +190,134 @@ tbody tr:last-child td{border-bottom:0}
   *{transition:none!important;animation:none!important}
   .bento:hover{transform:none}
 }
+
+/* ================= 2026-12-25 视觉精修层 ================= */
+:root{--max:880px;--line:#dfe3da;--muted:#4f5b52}
+.lead{max-width:100%;color:#4a564d}
+.prose-block p{max-width:100%}
+.breadcrumb span{color:#96a29a}
+.meta span{color:#96a29a}
+
+/* 顶栏导航：更深文字、清晰可点感 */
+.nav-home,.dropdown>summary{font-size:14.5px;font-weight:600;color:#34443a;border:1px solid transparent}
+.nav-home:hover,.dropdown>summary:hover{background:#f0f5ef;color:var(--accent);border-color:#dce7dc}
+.nav-home[aria-current="page"],.dropdown>summary.is-active{background:var(--accent-soft);color:var(--accent);font-weight:700}
+.caret{font-size:12px;color:#7c8c80}
+
+/* 下拉菜单：茶绿小圆点、更舒展 */
+.dropdown-menu{min-width:204px;padding:8px;border-color:#dde5dd;border-radius:12px;
+  box-shadow:0 14px 34px rgba(28,38,32,.13)}
+.dropdown-menu a{position:relative;padding:9px 14px 9px 28px;font-size:14.5px;color:#2b3830}
+.dropdown-menu a::before{content:"";position:absolute;left:12px;top:50%;width:5px;height:5px;
+  border-radius:50%;background:#a9c2b0;transform:translateY(-50%)}
+.dropdown-menu a:hover::before,.dropdown-menu a[aria-current="page"]::before{background:var(--accent)}
+
+/* 分组标题：标题与说明上下排列、左对齐 */
+.group-head{flex-direction:column;align-items:flex-start;gap:5px;padding-bottom:12px;margin-bottom:18px}
+.group-head h2{font-size:21px;font-weight:800}
+.group-sub{font-size:13.5px;color:var(--muted)}
+
+/* 六大茶类卡片：专属茶色顶条与徽章 */
+.tea-card{border-top:3px solid var(--tc,var(--accent));padding:18px 20px 16px}
+.tea-card .card-tag{color:var(--tc);background:var(--tbg);font-weight:700}
+.tea-card .card-arrow{top:20px;color:var(--tc);opacity:.7}
+.tea-card:hover .card-arrow{opacity:1}
+.tea-card.tea-green-tea{--tc:#3f7f44;--tbg:#ebf4ea}
+.tea-card.tea-white-tea{--tc:#768066;--tbg:#f0f2e9}
+.tea-card.tea-yellow-tea{--tc:#9a771c;--tbg:#faf2d7}
+.tea-card.tea-oolong-tea{--tc:#8a6d3b;--tbg:#f6efe2}
+.tea-card.tea-black-tea{--tc:#a84332;--tbg:#fbeae5}
+.tea-card.tea-dark-tea{--tc:#5c4230;--tbg:#efe9e2}
+.card-desc{font-size:13.5px;color:#4a564d;margin-top:7px}
+
+/* 实用指南卡片：白底清晰边框、茶绿标题 */
+.guide-card{background:var(--paper);border:1px solid #d6e1d7;border-radius:12px;padding:17px 18px 15px;
+  box-shadow:0 2px 6px rgba(28,38,32,.03)}
+.guide-card:hover{border-color:#9ec0a7;background:#f8fbf8}
+.guide-card .card-title{font-size:16px;font-weight:800;color:var(--accent)}
+.guide-card .card-desc{font-size:12.5px;color:var(--muted);margin-top:6px}
+.guide-card .card-arrow{color:var(--accent);opacity:.75;top:18px;right:15px}
+.home-group .table-wrap{margin-top:22px}
+.article-head + .table-wrap,article > .table-wrap:first-child{margin-top:26px}
+
+/* 表格卡片化 + 列宽约束 + 手机横向滚动不再压字 */
+.table-wrap{border:1px solid var(--line);border-radius:12px;background:var(--paper);
+  overflow-x:auto;margin:28px 0;padding:0}
+.table-wrap figcaption{font-size:15px;font-weight:700;color:var(--ink);letter-spacing:0;
+  padding:15px 16px 11px;margin:0}
+.table-wrap table{border:0;border-radius:0}
+th,td{padding:12px 14px}
+thead th{background:#eef4ee;border-bottom:1px solid #d6e2d7;font-weight:700}
+table.cols-2 th:first-child,table.cols-2 td:first-child{width:150px;min-width:120px;white-space:nowrap;
+  font-weight:600;color:var(--ink)}
+table.cols-3{min-width:580px}
+table.cols-3 th:first-child,table.cols-3 td:first-child{white-space:nowrap;font-weight:600}
+table.cols-4{min-width:680px}
+table.cols-4 th:first-child,table.cols-4 td:first-child{white-space:nowrap;font-weight:600}
+
+/* 速览卡片紧凑化 */
+.faq-block{margin-top:28px;padding:20px 26px 6px}
+.faq-block h2{margin-bottom:4px;font-size:15px}
+.qa{padding:14px 0}
+
+/* 参考资料框精简 */
+.provenance{margin-top:40px;padding:18px 22px}
+.provenance h2{font-size:13px;margin-bottom:6px}
+.provenance p{font-size:13px;color:#4f5b52}
+
+/* Markdown 文章正文完整排版 */
+.article-body{margin-top:34px}
+.article-body h2{font-size:20px;font-weight:800;margin:36px 0 12px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);color:var(--ink)}
+.article-body > h2:first-child{margin-top:6px}
+.article-body h3{font-size:17px;font-weight:700;margin:26px 0 8px;color:var(--ink)}
+.article-body p{color:#2a352d;line-height:1.85;margin:10px 0}
+.article-body strong{color:var(--ink);font-weight:700}
+.article-body ul,.article-body ol{margin:12px 0 18px;padding-left:2px;list-style:none}
+.article-body ul li{position:relative;padding-left:20px;margin:9px 0;line-height:1.8;color:#2a352d}
+.article-body ul li::before{content:"";position:absolute;left:2px;top:.74em;width:6px;height:6px;
+  border-radius:50%;background:var(--accent)}
+.article-body ol{list-style:decimal;padding-left:24px}
+.article-body ol li{margin:8px 0;line-height:1.8;color:#2a352d}
+.article-body blockquote{margin:18px 0;padding:12px 18px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);border-radius:0 10px 10px 0;color:#2f3a32}
+.article-body blockquote p{margin:0}
+
+/* 文章列表卡片 */
+.post-list{display:flex;flex-direction:column;gap:14px;margin-top:28px}
+.post-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;
+  transition:border-color .18s ease,transform .18s ease}
+.post-card:hover{border-color:#b2cbb7;transform:translateY(-1px)}
+.post-card h2{margin:0 0 8px;font-size:19px;font-weight:800;line-height:1.4}
+.post-card h2 a{color:var(--ink)}
+.post-card h2 a:hover{color:var(--accent);text-decoration:none}
+.post-meta{font-size:12.5px;color:var(--accent-2);font-weight:600;margin:0 0 10px}
+.post-desc{font-size:14.5px;color:#3d4840;margin:0;line-height:1.75}
+
+/* 后台入口自然融入页脚（去虚线突兀感） */
+.admin-entry{margin:20px 0 0;padding:0;border:0;font-size:12px}
+.admin-entry a{color:#6c7a6f}
+
+/* 移动端覆盖：双列紧凑卡片，避免一屏拉很长 */
+@media(max-width:760px){
+  .bento-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .guide-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .tea-card{padding:14px 14px 12px}
+  .tea-card .card-title{font-size:17px}
+  .tea-card .card-arrow{top:15px;right:12px;font-size:13px}
+  .card-tag{font-size:10.5px;padding:2px 7px;margin-bottom:9px}
+  .card-desc{font-size:12px;margin-top:6px}
+  .guide-card{padding:13px 14px}
+  .guide-card .card-title{font-size:15px}
+  .guide-card .card-arrow{top:15px;right:12px}
+  .group-head h2{font-size:19px}
+  .group-sub{font-size:12.5px}
+  .faq-block{padding:16px 18px 4px;margin-top:22px}
+  .provenance{padding:16px 18px}
+  .post-card{padding:18px}
+  .post-card h2{font-size:17px}
+  h1{font-size:25px}
+}
+@media(max-width:380px){
+  .card-desc{font-size:11.5px}
+}
