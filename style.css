@@ -32,7 +32,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .mark{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;
   background:var(--accent);color:#fff;font-size:19px;font-weight:700;
   box-shadow:0 2px 0 #14402c}
-.tagline{margin:14px 0 0;color:var(--muted);font-size:14px;line-height:1.7}
+.tagline{margin-top:14px;color:var(--muted);font-size:14px;line-height:1.7}
 
 /* 下拉导航：原生 <details>，零 JS、键盘可达、链接留在源码供 AI 抓取 */
 .site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:12px 24px 14px;

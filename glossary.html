@@ -195,5 +195,31 @@
       <p class="footer-links"><a href="sources.html">参考资料</a> · <a href="sitemap.xml">站点地图</a> · 更新 2026-12-24</p>
     </div>
   </footer>
+<script>
+(function () {
+  var dropdowns = document.querySelectorAll(".dropdown");
+  document.addEventListener("click", function (e) {
+    dropdowns.forEach(function (d) {
+      if (d.open && !d.contains(e.target)) d.open = false;
+    });
+  });
+  dropdowns.forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (d.open) dropdowns.forEach(function (o) {
+        if (o !== d) o.open = false;
+      });
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    dropdowns.forEach(function (d) {
+      if (!d.open) return;
+      var s = d.querySelector("summary");
+      d.open = false;
+      if (s && d.contains(document.activeElement)) s.focus();
+    });
+  });
+})();
+</script>
 </body>
 </html>
