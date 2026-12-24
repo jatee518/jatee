@@ -26,17 +26,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
 /* 顶栏 */
 .site-header{background:var(--paper);border-bottom:1px solid var(--line)}
-.site-header .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px}
+.site-header .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:18px;padding-bottom:14px}
 .brand{display:inline-flex;align-items:center;gap:11px;font-size:19px;font-weight:700;color:var(--ink);letter-spacing:.02em}
 .brand:hover{text-decoration:none;color:var(--accent)}
 .mark{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;
   background:var(--accent);color:#fff;font-size:19px;font-weight:700;
   box-shadow:0 2px 0 #14402c}
-.tagline{margin-top:14px;color:var(--muted);font-size:14px;line-height:1.7}
-
-/* 下拉导航：原生 <details>，零 JS、键盘可达、链接留在源码供 AI 抓取 */
-.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:12px 24px 14px;
-  border-top:1px solid var(--line);margin-top:16px}
+/* 下拉导航：原生 <details>，与品牌同一顶栏区域，链接留在源码供 AI 抓取 */
+.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
 .nav-home{font-size:14px;font-weight:700;color:var(--ink);padding:8px 14px;border-radius:8px}
 .nav-home:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .nav-home[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
@@ -106,8 +103,18 @@ tbody tr:last-child td{border-bottom:0}
 .provenance h2{border:0;margin:0 0 10px;font-size:14px;letter-spacing:.06em;color:var(--accent)}
 .provenance p{margin:6px 0;line-height:1.75}
 
+/* 首页分组：标题 + 一句话说明 + 内容 */
+.home-group{margin-top:36px}
+.group-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;
+  border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.group-head h2{margin:0;font-size:20px;font-weight:800}
+.group-sub{margin:0;font-size:13px;color:var(--muted)}
+.home-group .bento-grid{margin:0 0 14px}
+.home-group .table-wrap{margin:14px 0 0}
+.home-group .guide-grid{margin:0}
+
 /* 首页 Bento 网格：六大茶类 */
-.bento-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:36px 0 16px}
+.bento-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 14px}
 .bento{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);
   border-radius:var(--radius);padding:20px 22px;position:relative;
   transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
@@ -164,7 +171,8 @@ tbody tr:last-child td{border-bottom:0}
   .bento-grid{grid-template-columns:repeat(2,1fr)}
   .guide-grid{grid-template-columns:repeat(2,1fr)}
   h1{font-size:27px}
-  .site-nav{gap:2px 4px;padding:10px 24px 12px}
+  .site-header .bar{gap:8px;padding-top:14px;padding-bottom:10px}
+  .site-nav{width:100%;border-top:1px solid var(--line);padding-top:8px;gap:2px 4px}
   .dropdown>summary,.nav-home{padding:7px 10px}
 }
 @media(max-width:520px){
