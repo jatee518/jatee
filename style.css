@@ -306,10 +306,11 @@ table.cols-5 td.std-no{font-weight:700;color:var(--ink);font-variant-numeric:tab
 table.cols-5 td.std-date{white-space:nowrap;color:var(--muted)}
 table.cols-5 td.std-date .st{margin-top:5px}
 table.cols-5 th:last-child,table.cols-5 td:last-child{white-space:nowrap}
+table.cols-5 td.org{white-space:nowrap;font-size:13px}
 .st{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;
   background:#eef4ee;color:#26614a;white-space:nowrap}
 .st-soon{background:#fbf1dc;color:#7a5a14}
-.policy-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.policy-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .policy-link{display:flex;flex-direction:column;gap:5px;background:var(--paper);border:1px solid #d6e1d7;
   border-radius:12px;padding:15px 16px;color:var(--ink);transition:border-color .18s ease,transform .18s ease}
 .policy-link:hover{text-decoration:none;border-color:#9dbba6;transform:translateY(-1px)}
