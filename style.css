@@ -337,6 +337,10 @@ table.cols-5 td.src-cell a{margin-right:8px}
 .doc-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
 .doc-title{margin:0;font-size:17px;font-weight:800;line-height:1.5}
 .doc-tag{flex:none;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.views{flex:none;margin-left:auto;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap;
+  background:#f2f5f1;border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.visit-stats{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+.visit-stats b{color:var(--accent);font-variant-numeric:tabular-nums}
 .doc-meta{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:13.5px;line-height:1.7}
 .doc-meta dt{font-weight:700;color:#3f5147;white-space:nowrap}
 .doc-meta dd{margin:0;color:var(--muted)}

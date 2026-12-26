@@ -2,6 +2,7 @@
 User-agent: *
 Allow: /
 Disallow: /admin
+Disallow: /api/tea/
 
 # 主流生成式 AI 与搜索爬虫（显式放行）
 User-agent: GPTBot

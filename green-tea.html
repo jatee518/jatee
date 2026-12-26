@@ -184,6 +184,9 @@
         <p class="footer-brand">茶知源 · 中国茶知识库</p>
         <p class="footer-note">依据公开国家标准与权威资料整理，可溯源</p>
       </div>
+      <p class="visit-stats">全站累计浏览 <b data-stat="site-total">0</b> 次
+        （人类 <span data-stat="human">0</span> · AI 爬虫 <span data-stat="ai">0</span> · 搜索引擎 <span data-stat="search">0</span>） · 本页浏览 <b data-stat="page" data-page="green-tea.html">0</b>
+      </p>
       <p class="footer-links"><a href="standards.html">标准与政策</a> · <a href="sources.html">参考资料</a> · <a href="sitemap.xml">站点地图</a> · 更新 2026-12-27</p>
     </div>
   </footer>
@@ -211,6 +214,64 @@
       if (s && d.contains(document.activeElement)) s.focus();
     });
   });
+})();
+
+/* 访问统计：数字实时刷新 + 人类浏览行为上报（AI 爬虫不执行 JS，不计入文档浏览数） */
+(function () {
+  function fmt(n) { try { return n.toLocaleString("en-US"); } catch (e) { return String(n); } }
+  function curPage() {
+    var p = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    return p.indexOf(".html") >= 0 ? p : "index.html";
+  }
+  fetch("/api/tea/stats", { headers: { Accept: "application/json" } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d) return;
+      function set(sel, val) {
+        document.querySelectorAll(sel).forEach(function (el) { el.textContent = val; });
+      }
+      var s = d.site || {};
+      var total = (s.human || 0) + (s.ai || 0) + (s.search || 0) + (s.other || 0);
+      set('[data-stat="site-total"]', fmt(total));
+      set('[data-stat="human"]', fmt(s.human || 0));
+      set('[data-stat="ai"]', fmt(s.ai || 0));
+      set('[data-stat="search"]', fmt(s.search || 0));
+      var pg = (d.pages || {})[curPage()];
+      if (pg) {
+        set('[data-stat="page"]', fmt((pg.human || 0) + (pg.ai || 0) + (pg.search || 0) + (pg.other || 0)));
+      }
+      document.querySelectorAll("[data-doc]").forEach(function (el) {
+        var n = (d.docs || {})[el.getAttribute("data-doc")] || 0;
+        el.textContent = "浏览 " + fmt(n);
+      });
+    })
+    .catch(function () {});
+  var seen = {};
+  try {
+    var els = document.querySelectorAll("[data-doc]");
+    if ("IntersectionObserver" in window && els.length) {
+      var io = new IntersectionObserver(function (ents) {
+        ents.forEach(function (en) {
+          if (en.isIntersecting) seen[en.target.getAttribute("data-doc")] = 1;
+        });
+      }, { threshold: 0.35 });
+      els.forEach(function (el) { io.observe(el); });
+    } else {
+      els.forEach(function (el) { seen[el.getAttribute("data-doc")] = 1; });
+    }
+  } catch (e) {}
+  function send() {
+    var ids = Object.keys(seen);
+    if (!ids.length) return;
+    var payload = JSON.stringify({ page: curPage(), docs: ids });
+    try { navigator.sendBeacon("/api/tea/hit", payload); }
+    catch (e) {
+      fetch("/api/tea/hit", { method: "POST", body: payload, keepalive: true }).catch(function () {});
+    }
+    seen = {};
+  }
+  window.addEventListener("pagehide", send);
+  setTimeout(send, 8000);
 })();
 </script>
 </body>
