@@ -298,6 +298,35 @@ table.cols-4 th:first-child,table.cols-4 td:first-child{white-space:nowrap;font-
 .admin-entry{margin:20px 0 0;padding:0;border:0;font-size:12px}
 .admin-entry a{color:#6c7a6f}
 
+/* 标准与政策板块 */
+table.cols-5{min-width:0}
+table.cols-5 th:first-child,table.cols-5 td:first-child{white-space:nowrap;font-weight:600}
+table.cols-5 td{vertical-align:top;font-size:13.5px;line-height:1.65;padding:11px 12px}
+table.cols-5 td.std-no{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+table.cols-5 td.std-date{white-space:nowrap;color:var(--muted)}
+table.cols-5 td.std-date .st{margin-top:5px}
+table.cols-5 th:last-child,table.cols-5 td:last-child{white-space:nowrap}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;
+  background:#eef4ee;color:#26614a;white-space:nowrap}
+.st-soon{background:#fbf1dc;color:#7a5a14}
+.policy-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.policy-link{display:flex;flex-direction:column;gap:5px;background:var(--paper);border:1px solid #d6e1d7;
+  border-radius:12px;padding:15px 16px;color:var(--ink);transition:border-color .18s ease,transform .18s ease}
+.policy-link:hover{text-decoration:none;border-color:#9dbba6;transform:translateY(-1px)}
+.policy-name{font-size:15px;font-weight:800;color:var(--accent)}
+.policy-desc{font-size:12.5px;color:var(--muted);line-height:1.6}
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px 16px;margin:14px 0}
+.doc-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.doc-title{margin:0;font-size:17px;font-weight:800;line-height:1.5}
+.doc-tag{flex:none;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.doc-meta{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:13.5px;line-height:1.7}
+.doc-meta dt{font-weight:700;color:#3f5147;white-space:nowrap}
+.doc-meta dd{margin:0;color:var(--muted)}
+.doc-src a{color:var(--accent);word-break:break-all}
+.doc-body{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.doc-body ul{margin:0;padding-left:19px;font-size:14.5px;line-height:1.85;color:#2c3a31}
+.doc-body li{margin:5px 0}
+
 /* 移动端覆盖：双列紧凑卡片，避免一屏拉很长 */
 @media(max-width:760px){
   .bento-grid{grid-template-columns:repeat(2,1fr);gap:10px}
@@ -316,6 +345,16 @@ table.cols-4 th:first-child,table.cols-4 td:first-child{white-space:nowrap;font-
   .provenance{padding:16px 18px}
   .post-card{padding:18px}
   .post-card h2{font-size:17px}
+  table.cols-5{min-width:640px}
+  .policy-strip{grid-template-columns:repeat(2,1fr);gap:10px}
+  .policy-link{padding:12px 13px}
+  .policy-name{font-size:14px}
+  .policy-desc{font-size:11.5px}
+  .doc{padding:16px 16px 12px}
+  .doc-title{font-size:16px}
+  .doc-meta{grid-template-columns:1fr;gap:2px}
+  .doc-meta dt{margin-top:6px}
+  .doc-body ul{font-size:14px}
   h1{font-size:25px}
 }
 @media(max-width:380px){
