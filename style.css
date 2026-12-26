@@ -307,6 +307,21 @@ table.cols-5 td.std-date{white-space:nowrap;color:var(--muted)}
 table.cols-5 td.std-date .st{margin-top:5px}
 table.cols-5 th:last-child,table.cols-5 td:last-child{white-space:nowrap}
 table.cols-5 td.org{white-space:nowrap;font-size:13px}
+table.cols-5 td.src-cell{white-space:nowrap;font-size:13px}
+table.cols-5 td.src-cell a{margin-right:8px}
+.note-link{display:inline-block;font-size:12.5px;font-weight:700;color:#1d6b4f;
+  background:#e8f5ee;border:1px solid #b8dcc8;border-radius:6px;padding:2px 8px;
+  text-decoration:none;white-space:nowrap}
+.note-link:hover{background:#d8ecdf;text-decoration:none}
+.jump-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 0}
+.jump-bar a:not(.note-link){font-size:13.5px;font-weight:700;color:var(--accent)}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px 12px;margin:10px 0}
+.note-card .nc-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.note-card .nc-title{margin:0;font-size:15.5px;font-weight:800;line-height:1.5}
+.note-card .doc-meta{font-size:12.8px;gap:3px 12px;margin-top:8px}
+.note-card .doc-body{margin-top:8px;padding-top:8px}
+.note-card .doc-body ul{font-size:13.5px;line-height:1.75}
+.note-card .doc-body li{margin:3px 0}
 .st{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;
   background:#eef4ee;color:#26614a;white-space:nowrap}
 .st-soon{background:#fbf1dc;color:#7a5a14}
@@ -370,6 +385,9 @@ table.cols-5 td.org{white-space:nowrap;font-size:13px}
   .doc-meta{grid-template-columns:1fr;gap:2px}
   .doc-meta dt{margin-top:6px}
   .doc-body ul{font-size:14px}
+  .note-card{padding:14px}
+  .note-card .nc-title{font-size:14.5px}
+  .note-card .doc-body ul{font-size:13px}
   .ft-body{font-size:14px;line-height:1.85}
   .ft-head{font-size:14.5px}
   .ft-toc a{font-size:12px}
