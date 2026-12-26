@@ -24,9 +24,11 @@ a{color:var(--accent);text-decoration:none;transition:color .18s ease,background
 a:hover{text-decoration:underline}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 
-/* 顶栏 */
-.site-header{background:var(--paper);border-bottom:1px solid var(--line)}
-.site-header .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:18px;padding-bottom:14px}
+/* 顶栏（吸顶：滚动时导航始终可见） */
+.site-header{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--line);
+  box-shadow:0 1px 6px rgba(38,58,49,.06)}
+.site-header .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:14px;padding-bottom:12px}
+.doc,.note-card,.home-group,.prose-block,section[id],h4.ft-head{scroll-margin-top:78px}
 .brand{display:inline-flex;align-items:center;gap:11px;font-size:19px;font-weight:700;color:var(--ink);letter-spacing:.02em}
 .brand:hover{text-decoration:none;color:var(--accent)}
 .mark{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;
