@@ -31,5 +31,13 @@ User-agent: Meta-ExternalAgent
 Allow: /
 User-agent: Amazonbot
 Allow: /
+User-agent: Reflectionbot
+Allow: /
+User-agent: GoogleOther
+Allow: /
 
 Sitemap: https://tea.shilicha.cn/sitemap.xml
+
+# 给 AI 的整站纯文本与全文汇总（一次抓全，无需逐页解析）
+# https://tea.shilicha.cn/llms.txt
+# https://tea.shilicha.cn/llms-full.txt
